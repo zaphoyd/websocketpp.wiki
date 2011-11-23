@@ -10,6 +10,12 @@ h2. [[Build library]]
 
 h1. API
 
+h3. [[Server API]]
+
+h3. [[Client API]]
+
+h3. [[Connection Handler API]]
+
 
 
 
