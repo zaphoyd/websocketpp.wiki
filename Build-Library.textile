@@ -17,3 +17,4 @@ Build tested on
 * Fedora 15, gcc 4.6, boost 1.46
 * Ubunutu server, gcc,  boost 1.42
 
+[[Build on debian]]
