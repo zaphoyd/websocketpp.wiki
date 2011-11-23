@@ -8,6 +8,8 @@ h2.  [[Build-software-based-on-WebSocket++]]
 
 h2. [[Build library]]
 
+h1. API
+
 
 
 
