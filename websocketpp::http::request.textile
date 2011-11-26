@@ -7,12 +7,13 @@ See "@websocketpp::http@":/zaphoyd/websocketpp/wiki/websocketpp::http for types 
 h3. Member functions
 
 | Signature | Description |
-| @std::string get_method() const@ | Returns the value of the HTTP request method. E.g. GET, POST, etc |
-| @void set_method(const std::string& method)@ | Sets this request's HTTP method |
-| @std::string get_uri() const@ | Returns the value of the HTTP request uri/resource |
-| @void set_uri(const std::string& uri)@ | Sets this request's HTTP uri/resource |
-| @std::string get_request() const@ | Returns the raw source of the compiled HTTP request. |
-| @void parse_complete(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ and then parses the input as an HTTP request. Throws an @http::exception@ if the input is not a valid HTTP request. |
+| @uri()@ | Default constructor initializes to a NULL state that is not valid for reading. |
+| @uri(const std::string& method, const std::string& uri)@ | Construct a request initialized with the given method and uri. |
+| @void reset(const std::string& method, const std::string& uri)@ | Resets the request processor to a new request with the given method and uri |
+| @std::string get_method() const@ | Returns the value of the current HTTP request method. E.g. GET, POST, etc |
+| @std::string get_uri() const@ | Returns the value of the current HTTP request uri/resource |
+| @std::string get_request() const@ | Compiles the current request and returns the raw source HTTP request source. |
+| @void parse_complete(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ and then parses the input as an HTTP request. @parse_complete@ is equivilent to calling @reset@ with the request line followed by add_header for each header in the input Throws an @http::exception@ if the input is not a valid HTTP request. |
 
 h3. Thread safety
 
