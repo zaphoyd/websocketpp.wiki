@@ -19,6 +19,5 @@ h3. Thread safety
 
 h3. Requirements
 
-websocketpp/http/parser.hpp
-
-libwebsocketpp
+Defined in: websocketpp/http/parser.hpp
+Required Libraries: libwebsocketpp
