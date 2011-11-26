@@ -14,10 +14,10 @@ h3. Member functions
 
 h3. Thread safety
 
-*Distinct Objects*: safe
-*Shared Objects*: not safe
+*Distinct Objects*: Safe
+*Shared Objects*: Unsafe
 
 h3. Requirements
 
-Header: websocketpp/http/parser.hpp
-Library: libwebsocketpp
+*Header:* websocketpp/http/parser.hpp
+*Library:* libwebsocketpp
