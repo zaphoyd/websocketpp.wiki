@@ -1,0 +1,43 @@
+Note: this is a draft article from the 0.2.0 documentation that I am using to test wiki formatting.
+
+***
+a @uri@ represents a websocket URI. It can be used to parse a URI into individual components or build a URI string from individual components. 
+
+@class uri@
+
+h3. Types
+
+| Name | Description |
+| DEFAULT_PORT | Default WebSocket port (80) |
+| DEFAULT_SECURE_PORT | Default secure WebSocket port (443) |
+
+h3. Member functions
+
+| Function | Description |
+| @uri()@ | Default constructor? |
+| @uri(const std::string& uri)@ | Construct a URI from a string |
+| @uri(bool secure, const std::string& host, uint16_t port, const std::string& resource@ | Construct a URI from individual parts. |
+| alog | @alogger_type& alog()@ | returns a reference to the access logger |
+| elog | @elogger_type& elog()@ | returns a reference to the error logger |
+
+
+h3. Friends
+
+endpoint is friends with its role and socket base classes so that these CRTP classes can call protected members without leaking them into the public interface.
+
+h3. Related functions
+
+TODO
+
+h3. Thread safety
+
+All built in policies for endpoint will have the same thread safety features. Third party policies need not.
+
+*Distinct Objects*: safe
+*Shared Objects*: will be safe when complete. 
+
+h3. Requirements
+
+websocketpp/endpoint.hpp
+
+boost_system
