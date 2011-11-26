@@ -1,11 +1,12 @@
-Note: this is a draft article from the 0.2.0 documentation that I am using to test wiki formatting.
+This article refers to the upcoming v0.2.0 release.
 
 ***
-a @uri@ represents a websocket URI. It can be used to parse a URI into individual components or build a URI string from individual components. 
+
+a @uri@ represents a websocket URI. It can be used to parse a URI into individual components or build a URI string from individual components. Once constructed a URI cannot be changed. The URI constructor will throw a uri_exception if the given parameters do not constitute a valid WebSocket URI.
 
 @class uri@
 
-h3. Types
+h3. Types & Constants
 
 | Name | Description |
 | DEFAULT_PORT | Default WebSocket port (80) |
@@ -14,16 +15,14 @@ h3. Types
 h3. Member functions
 
 | Function | Description |
-| @uri()@ | Default constructor? |
 | @uri(const std::string& uri)@ | Construct a URI from a string |
 | @uri(bool secure, const std::string& host, uint16_t port, const std::string& resource@ | Construct a URI from individual parts. |
-| alog | @alogger_type& alog()@ | returns a reference to the access logger |
-| elog | @elogger_type& elog()@ | returns a reference to the error logger |
-
-
-h3. Friends
-
-endpoint is friends with its role and socket base classes so that these CRTP classes can call protected members without leaking them into the public interface.
+| @uri(bool secure, const std::string& host, const std::string& port, const std::string& resource@ | Construct a URI from individual parts (port as a string). |
+| @bool get_secure() const@ | Return whether or not the URI scheme indicates a secure connection (ie wss vs ws) |
+| @std::string get_host() const@ | Returns the host name component of the URI (without a port) |
+| @uint16_t get_port() const@ | Returns the port component of the URI |
+| @std::string get_resource() const@ | Returns the full resource component of the URI |
+| @std::string str() const@ | Returns a string with the full URI |
 
 h3. Related functions
 
@@ -31,13 +30,12 @@ TODO
 
 h3. Thread safety
 
-All built in policies for endpoint will have the same thread safety features. Third party policies need not.
+URI objects are immutable after construction.
 
 *Distinct Objects*: safe
-*Shared Objects*: will be safe when complete. 
+*Shared Objects*: safe
 
 h3. Requirements
 
-websocketpp/endpoint.hpp
-
-boost_system
+websocketpp/uri.hpp
+boost_system, boost_regex
