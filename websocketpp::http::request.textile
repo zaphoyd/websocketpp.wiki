@@ -7,11 +7,12 @@ See "@websocketpp::http@":/zaphoyd/websocketpp/wiki/websocketpp::http for types 
 h3. Member functions
 
 | Signature | Description |
-| @request(const std::string& method, std::string& uri)@| Constructs an HTTP request with the given parameters. |
 | @std::string get_method() const@ | Returns the value of the HTTP request method. E.g. GET, POST, etc |
-| @std::string get_uri() const | Returns the value of the HTTP request uri/resource |
+| @void set_method(const std::string& method)@ | Sets this request's HTTP method |
+| @std::string get_uri() const@ | Returns the value of the HTTP request uri/resource |
+| @void set_uri(const std::string& uri)@ | Sets this request's HTTP uri/resource |
 | @std::string get_request() const@ | Returns the raw source of the compiled HTTP request. |
-| @void parse_complete(std::istream& input) | Consumes bytes from @input@ until @\r\n\r\n@ and then parses the input as an HTTP request. Throws an @http::exception@ if the input is not a valid HTTP request. |
+| @void parse_complete(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ and then parses the input as an HTTP request. Throws an @http::exception@ if the input is not a valid HTTP request. |
 
 h3. Thread safety
 
