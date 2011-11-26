@@ -3,6 +3,7 @@ This article refers to the upcoming v0.2.0 release.
 ***
 
 @class uri@ represents a websocket URI. It can be used to parse a URI into individual components or build a URI string from individual components. Once constructed a URI cannot be changed. The URI constructor will throw a @uri_exception@ if the given parameters do not constitute a valid WebSocket URI.
+
 h3. Types & Constants
 
 | Name | Description |
@@ -26,6 +27,7 @@ h3. Thread safety
 URI objects are immutable after construction
 *Distinct Objects*: safe
 *Shared Objects*: safe
+
 h3. Requirements
 
 websocketpp/uri.hpp
