@@ -1,0 +1,20 @@
+@namespace http@ is a utility module related to working with HTTP requests and responses.
+
+h3. Types and Constants
+| Name | Description |
+| @status_code::value@ | Type of an enum defining all relevant  HTTP status codes |
+| @exception@ | Exception class for HTTP processing errors. The exception contains an error string as well as an HTTP error code and optional HTTP error message and body text |
+| @parser@ | Base class for HTTP parsing. Provides basic functionality for reading and writing http headers |
+| @request@ | Subclass of @parser@ that manages all functionality related to parsing and generating HTTP requests |
+| @response@ | Subclass of @parser@ that manages all functionality related to parsing and generating HTTP responses |
+
+h3. Free Functions
+
+| Signature | Description |
+| @std::string status_code::get_string(status_code::value value)@ | Returns the human readable string version of a given HTTP status code. "Unknown" is returned if the code supplied is not recognized |
+
+h3. Requirements
+websocketpp/http/constants.hpp (basics)
+websocketpp/http/parser.hpp (basics + parsers)
+
+libwebsocketpp
