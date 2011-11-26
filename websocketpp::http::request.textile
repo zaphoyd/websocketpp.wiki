@@ -6,6 +6,8 @@ See "@websocketpp::http@":/zaphoyd/websocketpp/wiki/websocketpp::http for types 
 
 h3. Member functions
 
+See "@websocketpp::http::parser@":/zaphoyd/websocketpp/wiki/websocketpp::http::parser for additional member functions defined in the base class.
+
 | Signature | Description |
 | @uri()@ | Default constructor initializes to a NULL state that is not valid for reading. |
 | @uri(const std::string& method, const std::string& uri)@ | Construct a request initialized with the given method and uri. |
