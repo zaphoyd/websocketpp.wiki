@@ -5,7 +5,7 @@ h3. Types and Constants
 | Name | Description |
 | @status_code::value@ | Type of an enum defining all relevant  HTTP status codes |
 | @exception@ | Exception class for HTTP processing errors. The exception contains an error string as well as an HTTP error code and optional HTTP error message and body text |
-| "@parser@":https://github.com/zaphoyd/websocketpp/wiki/websocketpp::http::parser | Base class for HTTP parsing. Provides basic functionality for reading and writing http headers |
+| "@parser@":websocketpp::http::parser | Base class for HTTP parsing. Provides basic functionality for reading and writing http headers |
 | @request@ | Subclass of @parser@ that manages all functionality related to parsing and generating HTTP requests |
 | @response@ | Subclass of @parser@ that manages all functionality related to parsing and generating HTTP responses |
 
