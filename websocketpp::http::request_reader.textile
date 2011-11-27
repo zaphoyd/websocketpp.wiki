@@ -1,4 +1,4 @@
-@class websocketpp::http::request : public websocketpp::http::parser@ provides functionality for reading and writing HTTP requests.
+@class websocketpp::http::request_reader@ provides functionality for reading HTTP requests.
 
 h3. Types
 
@@ -6,17 +6,14 @@ See "@websocketpp::http@":/zaphoyd/websocketpp/wiki/websocketpp::http for types 
 
 h3. Member functions
 
-See "@websocketpp::http::parser@":/zaphoyd/websocketpp/wiki/websocketpp::http::parser for additional member functions defined in the base class.
-
 | Signature | Description |
 | @request()@ | Default constructor initializes to a NULL state that is not valid for reading. |
-| @request(const std::string& method, const std::string& uri)@ | Construct a request initialized with the given method and uri. |
-| @void reset(const std::string& method, const std::string& uri)@ | Resets the request processor to a new request with the given method and uri |
-| @void consume(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ or EOF. Throws an @http::exception@ if the parser determines that the request so far cannot be a valid HTTP request. Equivilent to calling @reset@ with the request line followed by add_header for each header in the input. |
+| @void consume(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ or EOF. Throws an @http::exception@ if the parser determines that the request so far cannot be a valid HTTP request. |
 | @bool ready()@ | Returns whether or not the request paser is in a valid state for reading. Invalid states are: default constructed before @reset@ has been called, after @consume@ has been called but before enough data has been consumed to represent a complete HTTP request. |
 | @std::string get_method() const@ | Returns the value of the current HTTP request method. E.g. GET, POST, etc |
 | @std::string get_uri() const@ | Returns the value of the current HTTP request uri/resource |
 | @std::string get_request() const@ | Compiles the current request and returns the raw source HTTP request source. |
+| @std::string get_header(const std::string& key) const@ | Returns the value of the header with key @key@. |
 
 h3. Thread safety
 
