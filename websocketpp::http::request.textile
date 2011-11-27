@@ -9,8 +9,8 @@ h3. Member functions
 See "@websocketpp::http::parser@":/zaphoyd/websocketpp/wiki/websocketpp::http::parser for additional member functions defined in the base class.
 
 | Signature | Description |
-| @uri()@ | Default constructor initializes to a NULL state that is not valid for reading. |
-| @uri(const std::string& method, const std::string& uri)@ | Construct a request initialized with the given method and uri. |
+| @request()@ | Default constructor initializes to a NULL state that is not valid for reading. |
+| @request(const std::string& method, const std::string& uri)@ | Construct a request initialized with the given method and uri. |
 | @void reset(const std::string& method, const std::string& uri)@ | Resets the request processor to a new request with the given method and uri |
 | @void consume(std::istream& input)@ | Consumes bytes from @input@ until @\r\n\r\n@ or EOF. Throws an @http::exception@ if the parser determines that the request so far cannot be a valid HTTP request. Equivilent to calling @reset@ with the request line followed by add_header for each header in the input. |
 | @bool ready()@ | Returns whether or not the request paser is in a valid state for reading. Invalid states are: default constructed before @reset@ has been called, after @consume@ has been called but before enough data has been consumed to represent a complete HTTP request. |
