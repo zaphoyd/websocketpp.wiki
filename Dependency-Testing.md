@@ -17,7 +17,7 @@
 
 | Example | echo_server | echo_server_tls | echo_client | echo_client_tls | broadcast_server | stress_client |
 | Policies Used | role::server, socket::plain | role::server, socket::plain, socket::tls | role::client, socket::plain | role::client, socket::plain, socket::tls | role::server, socket::plain, socket::tis | role::client, socket::plain, socket::tls |
-| Libraries Required | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex, libssl, libcrypto | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex, libboost_random | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex, libboost_random, libssl, libcrypto | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex, libssl, libcrypto | libwebsocketpp, libboost_system, libboost_date_time, libboost_regex, libboost_random, lib boost_thread, libssl, libcrypto |
+| Libraries Required | websocketpp, boost_system, boost_date_time, boost_regex, pthread | websocketpp, boost_system, boost_date_time, boost_regex, ssl, crypto, pthread | websocketpp, boost_system, boost_date_time, boost_regex, boost_random, pthread | websocketpp, boost_system, boost_date_time, boost_regex, boost_random, ssl, crypto, pthread | websocketpp, boost_system, boost_date_time, boost_regex, ssl, crypto, pthread | websocketpp, boost_system, boost_date_time, boost_regex, boost_random, boost_thread, ssl, crypto, pthread |
 | Boost 1.48.0 | - | - | - | - | - | - |
 | Boost 1.47.0 | OK | OK | OK | - | OK | - |
 | Boost 1.46.1 | - | - | - | - | - | - |
