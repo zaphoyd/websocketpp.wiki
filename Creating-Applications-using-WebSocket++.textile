@@ -24,7 +24,6 @@ int main() {
     
     return 0;
 }
-
 </code></pre>
 
 This code will start an echo server on port 9002. New connections will be accepted and every time a message is received by any of them the on_message member function of echo_handler will be run.
