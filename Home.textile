@@ -1,6 +1,7 @@
 WebSocket++ 0.2.0 Documentation
 
 h2. Application API documentation
+
 [[overview]]
 [[role::server]]
 [[role::client]]
