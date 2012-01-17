@@ -3,6 +3,7 @@ A WebSocket++ application consists of two parts. An endpoint and a handler. The 
 Simplest example program:
 <pre><code>
 #include <websocketpp.hpp> // this is a convenience header that includes only the basics
+using websocketpp::server;
 
 // This handler extends the generic server handler to echo back received messages.
 struct echo_server_handler : public server::handler {
