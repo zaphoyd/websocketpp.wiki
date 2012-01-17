@@ -19,7 +19,6 @@ int main() {
     // instruct the endpoint to listen for connections on port 9002
     // this line will block until something within the endpoint event loop asks it to stop.
     echo_endpoint.listen(9002);
-    
     return 0;
 }
 </code></pre>
