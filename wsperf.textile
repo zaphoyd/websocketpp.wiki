@@ -20,8 +20,7 @@ URI of the server to connect to
 
 token=[string];
 Example: token=foo;
-String value that will be returned in the `token` field of all test related
-messages. A separate token should be sent for each unique test.
+String value that will be returned in the `token` field of all test related messages. A separate token should be sent for each unique test.
 
 quantile_count=[integer];
 Example: quantile_count=10;
@@ -29,8 +28,8 @@ How many histogram quantiles to return in the test results
 
 rtts=[bool];
 Example: rtts:true;
-Whether or not to return the full list of round trip times for each message
-primarily useful for debugging.
+Whether or not to return the full list of round trip times for each message primarily useful for debugging.
+
 size=[interger];
 Example: size=4096;
 Size of messages to send in bytes. Valid values 0 - max size_t
@@ -49,15 +48,9 @@ Whether or not to use binary websocket frames. (true=binary, false=utf8)
 
 sync=[bool];
 Example: sync=true;
-Syncronize messages. When sync is on wsperf will wait for a response before
-sending the next message. When sync is off, messages will be sent as quickly
-as possible.
+Syncronize messages. When sync is on wsperf will wait for a response before sending the next message. When sync is off, messages will be sent as quickly as possible.
 
 correctness=[string];
 Example: correctness=exact;
 Example: correctness=length;
-How to evaluate the correctness of responses. Exact checks each response for
-exact correctness. Length checks only that the response has the correct 
-length. Length mode is faster but won't catch invalid implimentations. Length
-mode can be used to test situations where you deliberately return incorrect
-bytes in order to compare performance (ex: performance with/without masking)
+How to evaluate the correctness of responses. Exact checks each response for exact correctness. Length checks only that the response has the correct length. Length mode is faster but won't catch invalid implimentations. Length mode can be used to test situations where you deliberately return incorrect bytes in order to compare performance (ex: performance with/without masking)
