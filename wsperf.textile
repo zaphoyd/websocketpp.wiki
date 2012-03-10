@@ -6,10 +6,10 @@ message_test:uri=ws://localhost:9000;size=4096;count=1000;timeout=10000;binary=t
 
 Autobahn 9.x test equivalents:
 
-| 9.1.x | message_test:uri=ws://localhost:9000;size=n;count=1;timeout=10000;binary=false;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; | n=65536, 262144, 1048576, 4194304, 8388608, 16777216 |
-| 9.2.x | message_test:uri=ws://localhost:9000;size=n;count=1;timeout=10000;binary=true;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; | n=65536, 262144, 1048576, 4194304, 8388608, 16777216 |
-| 9.7.x | message_test:uri=ws://localhost:9000;size=n;count=1000;timeout=10000;binary=false;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; | n=0, 16, 64, 256, 1024, 4096 |
-| 9.8.x | message_test:uri=ws://localhost:9000;size=n;count=1000;timeout=10000;binary=true;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; | n=0, 16, 64, 256, 1024, 4096 |
+| 9.1.x | n=65536, 262144, 1048576, 4194304, 8388608, 16777216 | message_test:uri=ws://localhost:9000;size=n;count=1;timeout=10000;binary=false;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; |
+| 9.2.x | n=65536, 262144, 1048576, 4194304, 8388608, 16777216 | message_test:uri=ws://localhost:9000;size=n;count=1;timeout=10000;binary=true;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; |
+| 9.7.x |  n=0, 16, 64, 256, 1024, 4096 | message_test:uri=ws://localhost:9000;size=n;count=1000;timeout=10000;binary=false;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; |
+| 9.8.x |  n=0, 16, 64, 256, 1024, 4096 | message_test:uri=ws://localhost:9000;size=n;count=1000;timeout=10000;binary=true;sync=true;correctness=exact;token=foo;quantile_count=10;rtts=false; |
 
 Detailed parameter documentation for message_test
 All parameters are required.
