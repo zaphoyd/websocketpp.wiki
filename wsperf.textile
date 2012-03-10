@@ -1,4 +1,4 @@
-=== message_test ===
+h2. message_test
 Message test is a tester that opens a connection to a remote echo server, sends some messages, and closes the connection. Detailed statistics are returned about the performance of the messages.
 
 Example Command:
