@@ -1,5 +1,5 @@
 **stress_test:**
-Each client will generate a message with an ID hash and send it to the server. Message send time and receive time are recorded. Times will all be recorded with the same clock so times for different connections should be compatible. Stats are streamed back to the commanding server.
+Open n connections to the server. Send messages from clients to server with an ID hash. Record stats about connection handshakes and messages sent. Stats are streamed back to the commanding server.
 
 Connection Options:
 
