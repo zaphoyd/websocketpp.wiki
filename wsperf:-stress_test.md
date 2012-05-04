@@ -17,28 +17,28 @@ Message Options
 * message delay (or random with a range?)
 * message batch size (how many messages to send after each delay)
 * message source (which connections should send messages: always random?)
-* message size (or random with a range?), note: caveats at small message sizes
+* message size (or random with a range?), note: small message sizes, specifically payload < sizeof(messageid), cannot be measured accurately
 * message content (always random?)
 * correctness checking (always strict?)
-* message sync (don't send a new message until all asks have been received)
+* message sync (don't send a new message until all acks have been received)
 
 Stats to send for each connection
 
 * connectionid
-* start connect
-* end tcp / start ws handshake
-* on_open
-* on_fail
-* on_close
-* connection close sent
+* start connect timestamp
+* end tcp / start ws handshake timestamp
+* on_open timestamp
+* on_fail timestamp
+* on_close timestamp
+* connection close sent timestamp
 
 Stats to send for each message
 
 * messageid
 * send connectionid?
 * recv connectionid?
-* send time
-* recv time
+* send timestamp
+* recv timestamp
 * opcode
 * payload length
 
