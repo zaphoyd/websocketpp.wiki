@@ -43,7 +43,7 @@ Size of messages to send in bytes. Valid values 0 - max size_t
 
 *count=[integer];*
 _Example: count=1000;_
-Number of test messages to send. Valid values 0-2^64
+Number of test messages to send. Valid values 0-2**64
 
 *timeout=[integer];*
 _Example: timeout=10000;_
@@ -61,3 +61,34 @@ Syncronize messages. When sync is on wsperf will wait for a response before send
 _Example: correctness=exact;_
 _Example: correctness=length;_
 How to evaluate the correctness of responses. Exact checks each response for exact correctness. Length checks only that the response has the correct length. Length mode is faster but won't catch invalid implimentations. Length mode can be used to test situations where you deliberately return incorrect bytes in order to compare performance (ex: performance with/without masking)
+
+h3. stress_test
+
+Stress test is a tester that opens a multiple connection to a remote echo server, sends some messages, and closes the connection. Basic statistics are returned about the performance of the messages and the tcp, websocket, and close handshakes for each connection.
+
+Example Command:
+stress_test:uri=ws://localhost:9000;token=stress;connection_count=5;handshake_delay=10;msg_count=5;msg_size=5000;
+
+*uri=[string];*
+_Example: uri=ws://localhost:9000;_
+URI of the server to connect to
+
+*token=[string];*
+_Example: token=foo;_
+String value that will be returned in the `token` field of all test related messages. A separate token should be sent for each unique test.
+
+*connection_count=[integer];*
+_Example: connection_count=50;_
+Number of connections to open. Valid values 1-2**64. *IMPORTANT*, values above ~250-1000 (depending on system) require significant configuration of the host operating system running wsperf and the operating system running the server you are testing and possibly your network infrastructure (firewalls, intrusion detection, DoS prevention systems, etc). I am currently compiling some wsperf-specific guidelines for tuning this.
+
+*handshake_delay=[integer];*
+_Example: handshake_delay=10;_
+How long to wait (in ms) between opening each connection.
+
+*msg_count=[integer];*
+_Example: msg_count=5;_
+Once all connections are made, send this many messages. Valid values are 0-2**64
+
+*msg_size=[integer];*
+_Example: msg_size=5000;_
+Size in bytes of each message.
