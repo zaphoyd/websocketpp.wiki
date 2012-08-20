@@ -1,3 +1,4 @@
+h2. Warning: this documentation is version 0.1 specific
 
 The Session API allows a handler to look up information about a session as well as interact with that session (send messages, close the connection, etc).
 
