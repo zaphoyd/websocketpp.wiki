@@ -1,9 +1,9 @@
-***
 Information below refers to version 0.3.x
 
 Version 0.3 will be the final version of the library. It is currently in development and can be found in the 'experimental' branch of the project. The 0.3.x branch is a complete RFC6455 WebSocket implementation and strictly passes every Autobahn test. The application facing API is presently incomplete. The 0.3 information below documents the application facing API as it has been implemented so far.
 
 h2. Overview & Project Goals
+
 WebSocket++ is a C++ library that can be used to implement WebSocket functionality. The goals of the project are to provide a WebSocket implementation that is simple, portable, flexible, lightweight, low level, and high performance. 
 
 WebSocket++ does not intended to be used alone as a web application framework or full featured web services platform. As such the components, examples, and performance tuning are geared exclusively towards operation as a WebSocket client or server. There are some minimal convenience features that stray from this (for example the ability to respond to HTTP requests other than WebSocket Upgrade requests) but these are not the focus of the project. In particular WebSocket++ does not intend to implement any non-WebSocket related fallback options (ajax / long polling / comet / etc).
