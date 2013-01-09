@@ -3,10 +3,33 @@ Information below refers to version 0.3.x
 
 Version 0.3 will be the final version of the library. It is currently in development and can be found in the 'experimental' branch of the project. The 0.3.x branch is a complete RFC6455 WebSocket implementation and strictly passes every Autobahn test. The application facing API is presently incomplete. The 0.3 information below documents the application facing API as it has been implemented so far.
 
+h2. Overview & Project Goals
+WebSocket++ is a C++ library that can be used to implement WebSocket functionality. The goals of the project are to provide a WebSocket implementation that is simple, portable, flexible, lightweight, low level, and high performance. 
+
+WebSocket++ does not intended to be used alone as a web application framework or full featured web services platform. As such the components, examples, and performance tuning are geared exclusively towards operation as a WebSocket client or server. There are some minimal convenience features that stray from this (for example the ability to respond to HTTP requests other than WebSocket Upgrade requests) but these are not the focus of the project. In particular WebSocket++ does not intend to implement any non-WebSocket related fallback options (ajax / long polling / comet / etc).
+
+In order to remain compact and improve portability, the WebSocket++ project strives to reduce or eliminate external dependencies where possible and appropriate. WebSocket++ core has no dependencies other than the C++11 STL. For non-C++11 compilers the Boost libraries provide drop in polyfills for the C++11 functionality used.
+
+WebSocket++ implements a pluggable data transport component. The default component allows reduced functionality by using STL iostream. This component has no non-STL dependencies and can be used in a C++11 environment without Boost. Also included is a Boost ASIO based transport component that provides full featured network client/server functionality. This component requires Boost ASIO. As an advanced option, WebSocket++ supports custom transport layers if you want to provide your own using another library.
+
+In order to accommodate the wide variety of use cases WebSocket++ has collected, the library is built in a way that most of the major components are loosely coupled and can be swapped out and replaced. WebSocket++ will attempt to track the future development of the WebSocket protocol and any extensions as they are developed.
+
+h2. Getting Started 
+
+WebSocket++ code is available on github at https://github.com/zaphoyd/websocketpp
+The official project homepage lives at http://www.zaphoyd.com/websocketpp
+
+The official build system for the examples and unit tests is scons. If you are not building the examples or unit tests scons is not needed. More Information: [[Building the Examples and Unit Tests]]
+
+WebSocket++ is a header only library. You can start using it by including the websocketpp source directory in your project's include path and including the appropriate WebSocket++ headers in your program. You may also need to include and/or link to appropriate Boost/system libraries. More information: [[Building your program with WebSocket++]], [[Walkthroughs of the example programs]]
+
+Questions, bugs, and issues should be posted to the project GitHub issues queue. If you are using the 0.3.x branch please tag any issues with the 0.3.x label.
+
+WebSocket++ is written and maintained by Peter Thorson. You can contact me via GitHub messaging or via email at websocket@zaphoyd.com.
+
 ***
 Information below refers to version 0.2.x
 
-h2. Application API documentation
 
 [[overview]]
 [[role::server]]
@@ -14,7 +37,6 @@ h2. Application API documentation
 
 [[examples]]
 
-h2. Internal documentation
 
 
 ***
@@ -37,5 +59,4 @@ h3. [[Client API]]
 h3. [[Connection Handler API]]
 
 h3. [[Session API]]
-
 
