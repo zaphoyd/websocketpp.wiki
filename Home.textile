@@ -1,4 +1,10 @@
-WebSocket++ 0.2.0 Documentation
+***
+Information below refers to version 0.3.x
+
+Version 0.3 will be the final version of the library. It is currently in development and can be found in the 'experimental' branch of the project. The 0.3.x branch is a complete RFC6455 WebSocket implementation and strictly passes every Autobahn test. The application facing API is presently incomplete. The 0.3 information below documents the application facing API as it has been implemented so far.
+
+***
+Information below refers to version 0.2.x
 
 h2. Application API documentation
 
@@ -31,6 +37,5 @@ h3. [[Client API]]
 h3. [[Connection Handler API]]
 
 h3. [[Session API]]
-
 
 
