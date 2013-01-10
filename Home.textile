@@ -19,6 +19,12 @@ h2. Getting Started
 WebSocket++ code is available on github at https://github.com/zaphoyd/websocketpp
 The official project homepage lives at http://www.zaphoyd.com/websocketpp
 
+The WebSocket++ repository is organized into several directories:
+
+* examples: Example programs that demonstrate how to build basic versions of some commonly used patterns for WebSocket clients and servers.
+* test: Unit tests that confirm that the code you have works properly and help detect platform specific issues.
+* websocketpp: All of the library code and default configuration files.
+
 The official build system for the examples and unit tests is scons. If you are not building the examples or unit tests scons is not needed. More Information: [[Building the Examples and Unit Tests]]
 
 WebSocket++ is a header only library. You can start using it by including the websocketpp source directory in your project's include path and including the appropriate WebSocket++ headers in your program. You may also need to include and/or link to appropriate Boost/system libraries. More information: [[Building your program with WebSocket++]], [[Walkthroughs of the example programs]]
@@ -59,4 +65,3 @@ h3. [[Client API]]
 h3. [[Connection Handler API]]
 
 h3. [[Session API]]
-
