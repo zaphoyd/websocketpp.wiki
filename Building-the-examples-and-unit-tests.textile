@@ -1,0 +1,26 @@
+Building the examples and tests are not necessary to start using WebSocket++. You can get a lot of information from the examples without building them. The unit tests can be helpful, however, if you are trying to build a WebSocket++ program on a new platform or with new versions of Boost.
+
+The build system for the examples and tests is "Scons":http://www.scons.org. Scons will attempt to build all of the examples and all of the tests that can be built given the available libraries and compiler capabilities. With all options enabled it will build every test both using the C++11 only mode as well as using Boost as a fallback. If the libraries necessary for tls or zlib support are available it will build those tests. There are several environment variables that may be set to change the behavior of the build system. Some are required and some are optional.
+
+The output of the build program is to the build folder within the project repository. Examples are put in build/release/* and tests in build/test/*.
+
+h2. How to build
+
+h3. Set up environment
+
+All commands should be run from the project root directory. Boost is required for building the examples and unit tests.
+
+|Variable|Required?|Purpose|Examples|
+|BOOST_ROOT|Yes, unless BOOST_INCLUDES and BOOST_LIB are set|Path to a boost project directory that has been built in place|export BOOST_ROOT=~/Documents/boost_1_51_0|
+|BOOST_INCLUDES and BOOST_LIBS|Yes, unless BOOST_ROOT is set|Path to the include and library directories where boost is installed|export BOOST_INCLUDES=/usr/local/include;export BOOST_LIBS=/usr/local/lib/boost|
+|BOOST_ROOT_CPP11|Yes, for CPP11 builds|Similar to BOOST_ROOT but allows linking to a separate version of Boost compiled against a C++11 STL||
+|BOOST_INCLUDES_CPP11 and BOOST_LIBS_CPP11|Yes, for CPP11 builds where BOOST_ROOT_CPP11 is not set|Similar to BOOST_INCLUDES and BOOST_LIBS but will be used for the C++11 STL builds||
+|CXX|No|Allows changing the default compiler|export CXX=clang++|
+|CXXFLAGS|No|Allows adding arbitrary extra compiler flags||
+|LINKFLAGS|No|Allows adding arbitrary extra linker flags||
+
+h3. Build commands
+
+* <pre><code>scons</code></pre>: build everything
+* <pre><code>scons test</code></pre>: build and run all tests
+* <pre><code>scons examples/echo_server</code></pre>: build a specific example (in this case echo_server)
