@@ -31,3 +31,4 @@ h3. Build environments confirmed working
 |Operating System|Compiler|Boost Version|Status|
 |Mac OS X 10.8|XCode 4.5.2/Apple clang version 4.1 (tags/Apple/clang-421.11.66) (based on LLVM 3.1svn)|1.51.0|Builds all examples and all tests pass. Minor hack required to fix a bug in with Apple's bundled libc++|
 |Mac OS X 10.8|XCode 4.5.2/GCC 4.2 (XCode bundled)|1.51.0|Builds non-C++11 examples and non-C++11 tests pass.|
+|Ubuntu 12.04 LTS|gcc version 4.6.3 (Ubuntu/Linaro 4.6.3-1ubuntu5) |1.52.0|Builds all examples and all tests pass. boost_regex used to work around libstdc++'s poor C++11 <regex> support|
