@@ -21,6 +21,9 @@ All commands should be run from the project root directory. Boost is required fo
 
 h3. Build commands
 
-* <pre><code>scons</code></pre>: build everything
-* <pre><code>scons test</code></pre>: build and run all tests
-* <pre><code>scons examples/echo_server</code></pre>: build a specific example (in this case echo_server)
+<pre><code>scons</code></pre>
+build everything
+<pre><code>scons test</code></pre>
+build and run all tests
+<pre><code>scons examples/echo_server</code></pre>
+build a specific example (in this case echo_server)
