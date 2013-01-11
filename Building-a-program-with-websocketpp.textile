@@ -16,6 +16,8 @@ Your program will need to link to external libraries depending on what your buil
 
 h3. Creating a program that uses WebSocket++
 
+WebSocket++ provides several types of objects to use to configure and control the WebSocket functionality within your program. The most important of these is the Endpoint. An endpoint represents one of the two roles within a WebSocket connection, client and server.
+
 WebSocket++ endpoints are created by choosing a role and a config. The role determines what sort of operations the endpoint is capable of performing. The config determines what shared components are used and what the default values are. WebSocket++ includes some default configurations you can use out of the box and you can customize them to suit your application. More information about exactly how you can set up your own configuration types: [[Configuring Endpoints]].
 
 h4. Default Roles
