@@ -27,7 +27,7 @@ The WebSocket++ repository is organized into several directories:
 
 The official build system for the examples and unit tests is scons. If you are not building the examples or unit tests scons is not needed. More Information: [[Building the Examples and Unit Tests]]
 
-WebSocket++ is a header only library. You can start using it by including the websocketpp source directory in your project's include path and including the appropriate WebSocket++ headers in your program. You may also need to include and/or link to appropriate Boost/system libraries. More information: [[Building your program with WebSocket++]], [[Walkthroughs of the example programs]]
+WebSocket++ is a header only library. You can start using it by including the websocketpp source directory in your project's include path and including the appropriate WebSocket++ headers in your program. You may also need to include and/or link to appropriate Boost/system libraries. More information: [[Building your program with websocketpp]], [[Walkthroughs of the example programs]]
 
 Questions, bugs, and issues should be posted to the project GitHub issues queue. If you are using the 0.3.x branch please tag any issues with the 0.3.x label.
 
