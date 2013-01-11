@@ -18,7 +18,7 @@ h3. Creating a program that uses WebSocket++
 
 WebSocket++ provides several types of objects to use to configure and control the WebSocket functionality within your program. The most important of these is the Endpoint. An endpoint represents one of the two roles within a WebSocket connection, client and server.
 
-WebSocket++ endpoints are created by choosing a role and a config. The role determines what sort of operations the endpoint is capable of performing. The config determines what shared components are used and what the default values are. WebSocket++ includes some default configurations you can use out of the box and you can customize them to suit your application. More information about exactly how you can set up your own configuration types: [[Configuring Endpoints]].
+WebSocket++ endpoints are created by choosing a role and a config. The role determines what sort of operations the endpoint is capable of performing. The config determines what shared components are used and what the default values are. WebSocket++ includes some default configurations you can use out of the box. Advanced users may create their own config types to tailor endpoint behavior to a specific application. More information about exactly how you can set up your own configuration types: [[Configuring Endpoints]].
 
 h4. Default Roles
 
@@ -32,3 +32,15 @@ h4. Default Configs
 |websocketpp::config::core|websocketpp/config/core.hpp|Low dependency limited feature config with transport based on STL iostreams|C++11 STL|
 |websocketpp::config::asio|websocketpp/config/asio_no_tls.hpp or websocketpp/config/asio.hpp|Medium dependency full featured config with Boost ASIO based transport|C++11 STL or Boost, lib boost_system, pthread|
 |websocketpp::config::asio_tls|websocketpp/config/asio.hpp|Higher dependency full featured config with Boost ASIO based transport and TLS support|C++11 STL or Boost, libboost_system, pthread, libcrypto, libssl|
+
+Each combination of role and config will create an endpoint with different interfaces and behaviors. The types described within the config can add new methods to the Endpoint object. Please refer to the documentation for the config that you are using for more details on the interface it exposes through the endpoint.
+
+h3. Using server<config::asio>
+
+For an initial demonstration we will look at how the server role and config::asio combine to create a basic WebSocket echo server.
+
+First we include the config and role that we intend to use. In this case we are including asio_no_tls.hpp to avoid pulling in TLS related dependencies for this simple example. config/asio.hpp will include both plain and tls configs and the dependencies for both.
+<pre><code>
+#include <websocketpp/config/asio_no_tls.hpp>
+#include <websocketpp/server.hpp>
+</code></pre>
