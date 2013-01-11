@@ -40,7 +40,6 @@ h3. Using server<config::asio>
 For an initial demonstration we will look at how the server role and config::asio combine to create a basic WebSocket echo server.
 
 First we include the config and role that we intend to use. In this case we are including asio_no_tls.hpp to avoid pulling in TLS related dependencies for this simple example. config/asio.hpp will include both plain and tls configs and the dependencies for both.
-<pre><code>
-#include <websocketpp/config/asio_no_tls.hpp>
+<pre><code>#include <websocketpp/config/asio_no_tls.hpp>
 #include <websocketpp/server.hpp>
 </code></pre>
