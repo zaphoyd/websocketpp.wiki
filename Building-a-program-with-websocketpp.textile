@@ -65,13 +65,13 @@ Next we will set up the program itself. Details about what each operation do are
     // using both IPv4 and IPv6. See the asio transport component documentation 
     // for information on customizing this behavior
     print_server.listen(9002);
-
+    
     // This method tells the server to post the ASIO io_service work actions for 
     // accepting new connections. No connections will actually be accepted until
     // the io_service actually runs. If the io_service was running when 
     // start_accept is called connections will be accepted immediately.
     print_server.start_accept();
-
+    
     // Start the internal asio io_service run loop. This method will block now 
     // running the io_service event loop until the server is killed.
     print_server.run();
