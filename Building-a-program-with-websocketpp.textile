@@ -35,7 +35,7 @@ h4. Default Configs
 
 Each combination of role and config will create an endpoint with different interfaces and behaviors. The types described within the config can add new methods to the Endpoint object. Please refer to the documentation for the config that you are using for more details on the interface it exposes through the endpoint.
 
-h3. Using server<config::asio>
+h3. Using server < config::asio >
 
 For an initial demonstration we will look at how the server role and config::asio combine to create a basic WebSocket echo server.
 
