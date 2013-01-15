@@ -1,5 +1,7 @@
 Information below refers to version 0.3.x
 
+The information here represents selected excerpts from the WebSocket++ 0.3.x User Manual available in full form on the project website at http://www.zaphoyd.com/websocketpp/
+
 Version 0.3 will be the final version of the library. It is currently in development and can be found in the 'experimental' branch of the project. The 0.3.x branch is a complete RFC6455 WebSocket implementation and strictly passes every Autobahn test. The application facing API is presently incomplete. The 0.3 information below documents the application facing API as it has been implemented so far.
 
 h2. Overview & Project Goals
