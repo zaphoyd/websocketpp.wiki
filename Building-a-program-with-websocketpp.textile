@@ -1,3 +1,5 @@
+bq. NOTE: this documentation refers to library release 0.3.x
+
 As WebSocket++ is a header only library all that is necessary to include it in your program is to include the WebSocket++ repository directory in your include path or alternatively, install the websocketpp code directory somewhere already in your include path.
 
 h3. Required External Libraries
