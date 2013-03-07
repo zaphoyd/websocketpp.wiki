@@ -1,3 +1,5 @@
+bq. NOTE: this documentation refers to library release 0.3.x
+
 Building the examples and tests are not necessary to start using WebSocket++. You can get a lot of information from the examples without building them. The unit tests can be helpful, however, if you are trying to build a WebSocket++ program on a new platform or with new versions of Boost.
 
 The build system for the examples and tests is "Scons":http://www.scons.org. Scons will attempt to build all of the examples and all of the tests that can be built given the available libraries and compiler capabilities. With all options enabled it will build every test both using the C++11 only mode as well as using Boost as a fallback. If the libraries necessary for tls or zlib support are available it will build those tests. There are several environment variables that may be set to change the behavior of the build system. Some are required and some are optional.
