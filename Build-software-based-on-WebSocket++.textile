@@ -1,4 +1,4 @@
-bq. NOTE: this documentation refers to the 0.2.x release. The equivilent document for 0.3.x can be found at http://www.zaphoyd.com/websocketpp/manual/building-program-websocket
+bq. NOTE: this documentation refers to the 0.2.x release. The equivilent document for 0.3.x can be found at "http://www.zaphoyd.com/websocketpp/manual/building-program-websocket":http://www.zaphoyd.com/websocketpp/manual/building-program-websocket
 
 Building a program using WebSocket++ has two parts:
 
