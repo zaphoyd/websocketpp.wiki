@@ -19,5 +19,3 @@ In `~` directory download boost (1.53.0 as of this edit) `wget http://sourceforg
 Then, make sure your libraries are linked by inserting `export LD_LIBRARY_PATH=/usr/local/lib` and `export BOOST_ROOT=~/boost_1_53_0` into `/etc/bash.bashrc`.
 
 Finally, get the websocket++ zip `wget https://github.com/zaphoyd/websocketpp/archive/experimental.zip` and unzip it `unzip experimental.zip`, and you're ready to go!
-
-Now, you compile with `scons`.  Just add your project to the `SConstruct` file in the `websocketpp-experimental` root.
