@@ -18,4 +18,4 @@ In `~` directory download boost (1.53.0 as of this edit) `wget http://sourceforg
 
 Then, make sure your libraries are linked by inserting `export LD_LIBRARY_PATH=/usr/local/lib` and `export BOOST_ROOT=~/boost_1_53_0` into `/etc/bash.bashrc`.
 
-Finally, get the websocket++ zip `wget https://github.com/zaphoyd/websocketpp/archive/master.zip` and unzip it `unzip experimental.zip`, and you're ready to go!
+Finally, get the websocket++ zip `wget https://github.com/zaphoyd/websocketpp/archive/master.zip` and unzip it `unzip master.zip`, and you're ready to go!
