@@ -1,1 +1,0 @@
-This page will include documentation about the echo_server example.
