@@ -1,1 +1,0 @@
-there is no api documentation. you have to somehow figure out how to use the api yourself ;(
