@@ -1,8 +1,8 @@
 
-h2.Installer "Download":https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip
+Installer "Download":https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip
 
 
-[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
 
 Information below refers to version 0.3.x
 
