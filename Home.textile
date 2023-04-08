@@ -1,9 +1,4 @@
 
-Installer "Download":https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip
-
-
-
-
 Information below refers to version 0.3.x
 
 The information here represents selected excerpts from the WebSocket++ 0.3.x User Manual available in full form on the project website at "http://www.zaphoyd.com/websocketpp/":http://www.zaphoyd.com/websocketpp/
